@@ -65,7 +65,7 @@ document.getElementById('submit-btn').addEventListener('click', async () => {
     btn.disabled = true;
 
     try {
-        const response = await fetch('http://localhost:3000/setup', {
+        const response = await fetch('/setup', {
             method: 'POST',
             body: formData
         });
