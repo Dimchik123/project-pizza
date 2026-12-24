@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const pageTitle = document.getElementById("page-title");
     const siteLogo = document.getElementById("site-logo");
 
-    fetch("http://localhost:3000/site")
+    fetch("/site")
         .then((response) => response.json())
         .then((site) => {
             if (site.title) {
