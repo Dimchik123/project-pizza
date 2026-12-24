@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание магазина</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="head">
+            <h2 class="title">СОЗДАНИЕ СТРАНИЦЫ МАГАЗИНА</h2>
+        </div>
+        
+        <p>Название вашего магазина</p>
+        <input type="text" id="store-title" class="inp" maxlength="30" placeholder="Введите название">
+        
+        <p>Логотип вашего магазина</p>
+        <input type="file" id="store-logo" accept="image/*" class="in">
+        
+        <p>Количество товаров</p>
+        <input type="number" id="product-count" class="inp" min="1" max="500" step="1" value="1">
+        
+        <div class="box" id="box">
+            <div class="product" data-index="0">
+                <p>Тип товара (категория)</p>
+                <input type="text" class="inp prod-category" maxlength="30">
+                <p>Название товара</p>
+                <input type="text" class="inp prod-name" maxlength="30">
+                <p>Фото товара</p>
+                <input type="file" class="in prod-image" accept="image/*">
+                <p>Цена товара</p>
+                <input type="number" class="inp prod-price" min="1" placeholder="Цена">
+            </div>
+        </div> 
+        
+        <button class="but" id="submit-btn">ОТПРАВИТЬ</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

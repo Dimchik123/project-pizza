@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>:)</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="head">
+            <h1 class="title">САЙТ ГОТОВ</h1>
+        </div>
+        <p class="link">
+            Ссылка на ваш сайт: 
+            <a href="../main/main.html" class="link-btn" id="main-link">Перейти в магазин</a>
+        </p>
+        <p class="redirect-info">
+            Автоматический переход через <span id="timer">3</span> сек.
+            <button class="cancel-btn" id="cancel-redirect">Отмена</button>
+        </p>
+        <img src="котик.jpg" alt="котик" class="cat">
+    </div>
+
+    <script>
+        let seconds = 3;
+        const timerElement = document.getElementById('timer');
+        const cancelBtn = document.getElementById('cancel-redirect');
+        const mainLink = document.getElementById('main-link');
+
+        const redirectInterval = setInterval(() => {
+            seconds--;
+            timerElement.innerText = seconds;
+            if (seconds <= 0) {
+                clearInterval(redirectInterval);
+                window.location.href = mainLink.href;
+            }
+        }, 1000);
+        cancelBtn.addEventListener('click', () => {
+            clearInterval(redirectInterval);
+            document.querySelector('.redirect-info').innerHTML = 
+                'Автопереход отменён. Нажмите на ссылку выше, чтобы перейти вручную.';
+        });
+    </script>
+</body>
+</html>
