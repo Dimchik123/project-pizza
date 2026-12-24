@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
     updateCartUI();
 
     function loadSiteSettings() {
-        return fetch("http://localhost:3000/site")
+        return fetch("/site")
             .then((response) => response.json())
             .then((site) => {
                 if (site.title) {
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function loadPizzas() {
-        return fetch("http://localhost:3000/pizzas")
+        return fetch("/pizzas")
             .then((response) => response.json())
             .then((data) => {
                 if (Array.isArray(data)) {
