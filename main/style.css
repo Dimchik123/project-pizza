@@ -83,6 +83,9 @@ body{
 }
 .pizza img{
     margin: 0 10px;
+    width: 280px;
+    height: 280px;
+    object-fit: contain;
 }
 .name{
     font-weight: 800;
